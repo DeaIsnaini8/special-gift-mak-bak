@@ -1,0 +1,1295 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Family Japung — Untuk Mak & Bak ♡</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --wine: #681d2c;
+  --red: #a52d43;
+  --cherry: #c34b60;
+  --pink: #e8b9bd;
+  --soft-pink: #f5e5e3;
+  --cream: #fffaf4;
+  --paper: #fffdf9;
+  --ink: #432b2b;
+  --muted: #927777;
+  --line: #eadbd5;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--cream);
+  color: var(--ink);
+  font-family: 'DM Sans', sans-serif;
+  overflow-x: hidden;
+}
+
+button { font: inherit; }
+
+::selection {
+  background: var(--pink);
+  color: var(--wine);
+}
+
+.section {
+  padding: 100px 22px;
+  position: relative;
+}
+
+.container {
+  width: min(100%, 1050px);
+  margin: auto;
+}
+
+.eyebrow {
+  color: var(--red);
+  font-size: 10px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.script { font-family: 'Caveat', cursive; }
+.serif { font-family: 'Playfair Display', serif; }
+.center { text-align: center; }
+
+/* =========================
+   SAMPUL
+========================= */
+
+.cover {
+  min-height: 100svh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 35px 20px;
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 12% 20%, #f4dedc 0, transparent 22%),
+    radial-gradient(circle at 88% 80%, #f1d9d5 0, transparent 25%),
+    #fff9f2;
+}
+
+.cover::before,
+.cover::after {
+  content: "";
+  position: absolute;
+  width: 220px;
+  height: 220px;
+  border: 1px solid #d9aeb0;
+  border-radius: 50%;
+  opacity: .35;
+}
+
+.cover::before {
+  top: -120px;
+  left: -80px;
+}
+
+.cover::after {
+  bottom: -130px;
+  right: -70px;
+}
+
+.cover-card {
+  width: min(100%, 700px);
+  min-height: 690px;
+  position: relative;
+  padding: 65px 30px 55px;
+  border: 1px solid #e8d1c9;
+  background: rgba(255, 253, 248, .88);
+  box-shadow: 0 20px 70px rgba(104, 29, 44, .09);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.cover-card::before {
+  content: "";
+  position: absolute;
+  inset: 10px;
+  border: 1px solid #f0dfd8;
+  pointer-events: none;
+}
+
+.cover-top {
+  position: absolute;
+  top: 32px;
+  left: 0;
+  right: 0;
+  font-size: 9px;
+  letter-spacing: 3px;
+  color: var(--muted);
+  text-transform: uppercase;
+}
+
+.cover-stamp {
+  width: 94px;
+  height: 94px;
+  border: 1px solid #d9a5a9;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  margin-bottom: 26px;
+  background: #fff8f4;
+  box-shadow: 0 0 0 6px #fff8f4, 0 0 0 7px #ead0ca;
+}
+
+.cover-stamp span { font-size: 43px; }
+
+.cover-kicker {
+  font-family: 'Caveat', cursive;
+  font-size: 24px;
+  color: var(--red);
+  margin-bottom: 12px;
+}
+
+.cover h1 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 500;
+  font-size: clamp(48px, 9vw, 83px);
+  line-height: .98;
+  letter-spacing: -3px;
+  color: var(--wine);
+}
+
+.cover h1 em {
+  color: var(--cherry);
+  font-weight: 500;
+}
+
+.cover-subtitle {
+  margin-top: 24px;
+  color: #856b68;
+  font-family: 'Playfair Display', serif;
+  font-size: 15px;
+  font-style: italic;
+  line-height: 1.8;
+}
+
+.cover-divider {
+  width: 100px;
+  height: 1px;
+  background: #d9b5b0;
+  margin: 27px 0;
+}
+
+.cover-dedication {
+  font-size: 10px;
+  letter-spacing: 2px;
+  line-height: 2;
+  color: #967b77;
+  text-transform: uppercase;
+}
+
+.open-button {
+  margin-top: 35px;
+  border: none;
+  border-radius: 50px;
+  padding: 15px 29px;
+  background: var(--wine);
+  color: white;
+  font-size: 11px;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: .3s;
+  box-shadow: 0 8px 20px #681d2c24;
+}
+
+.open-button:hover {
+  background: var(--cherry);
+  transform: translateY(-3px);
+}
+
+.cover-bottom {
+  position: absolute;
+  bottom: 29px;
+  font-family: 'Caveat', cursive;
+  font-size: 18px;
+  color: #b18b89;
+}
+
+.corner {
+  position: absolute;
+  color: #b85a68;
+  font-size: 24px;
+}
+
+.corner.one { top: 35px; left: 30px; }
+.corner.two { top: 35px; right: 30px; }
+.corner.three { bottom: 35px; left: 30px; }
+.corner.four { bottom: 35px; right: 30px; }
+
+/* =========================
+   PEMBUKA
+========================= */
+
+.intro {
+  background: var(--wine);
+  color: #fff7f0;
+  padding: 90px 22px;
+  overflow: hidden;
+}
+
+.intro-inner {
+  max-width: 760px;
+  margin: auto;
+  text-align: center;
+  position: relative;
+}
+
+.intro .eyebrow { color: #e8b9bd; }
+
+.intro h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(38px, 7vw, 65px);
+  font-weight: 500;
+  line-height: 1.1;
+  margin: 22px 0;
+}
+
+.intro h2 em { color: #e8b9bd; }
+
+.intro p {
+  max-width: 530px;
+  margin: auto;
+  font-size: 13px;
+  line-height: 2;
+  color: #e9d4d0;
+}
+
+.intro-flower {
+  font-size: 26px;
+  margin-top: 30px;
+  color: #e8b9bd;
+}
+
+/* =========================
+   SURAT
+========================= */
+
+.letter-section {
+  background:
+    radial-gradient(circle at 0% 10%, #f5e8e2, transparent 27%),
+    var(--cream);
+}
+
+.letter-heading {
+  text-align: center;
+  margin-bottom: 42px;
+}
+
+.letter-heading h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(37px, 6vw, 53px);
+  font-weight: 500;
+  color: var(--wine);
+  margin: 13px 0;
+}
+
+.letter-heading p {
+  font-family: 'Caveat', cursive;
+  font-size: 22px;
+  color: var(--cherry);
+}
+
+.letter-envelope {
+  max-width: 650px;
+  margin: auto;
+  padding: 48px 25px;
+  text-align: center;
+  background: var(--paper);
+  border: 1px solid #eadbd3;
+  box-shadow: 0 15px 50px rgba(80, 40, 40, .07);
+}
+
+.envelope-icon {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.letter-envelope p {
+  font-family: 'Playfair Display', serif;
+  color: var(--wine);
+  font-size: 20px;
+  line-height: 1.7;
+}
+
+.letter-envelope .small-note {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 10px;
+}
+
+.letter-button {
+  margin-top: 25px;
+  border: none;
+  border-radius: 50px;
+  padding: 14px 27px;
+  background: var(--wine);
+  color: white;
+  font-size: 11px;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.letter-button:hover {
+  background: var(--cherry);
+  transform: translateY(-2px);
+}
+
+.letter-paper {
+  display: none;
+  max-width: 780px;
+  margin: 35px auto 0;
+  background:
+    repeating-linear-gradient(
+      to bottom,
+      transparent 0,
+      transparent 39px,
+      #eadfd8 40px
+    ),
+    var(--paper);
+  border: 1px solid #eadbd3;
+  box-shadow: 0 15px 50px rgba(80, 40, 40, .07);
+  padding: 55px clamp(23px, 7vw, 75px);
+  position: relative;
+}
+
+.letter-paper.show {
+  display: block;
+  animation: letterAppear .7s ease;
+}
+
+@keyframes letterAppear {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.letter-paper::before {
+  content: "♡";
+  position: absolute;
+  top: 20px;
+  right: 26px;
+  font-size: 25px;
+  color: #c47b82;
+}
+
+.letter-date {
+  font-family: 'Caveat', cursive;
+  font-size: 21px;
+  color: var(--cherry);
+  margin-bottom: 23px;
+}
+
+.letter-paper p {
+  font-size: 14px;
+  line-height: 2.8;
+  color: #584443;
+  margin-bottom: 17px;
+  text-align: left;
+}
+
+.letter-paper .closing {
+  color: var(--wine);
+  font-weight: 600;
+}
+
+.letter-sign {
+  text-align: right;
+  margin-top: 30px;
+  color: var(--red);
+  font-family: 'Caveat', cursive;
+  font-size: 27px;
+}
+
+/* =========================
+   KUTIPAN
+========================= */
+
+.quote-section {
+  background: #f2e2df;
+  padding: 80px 22px;
+  text-align: center;
+}
+
+.quote-inner {
+  max-width: 700px;
+  margin: auto;
+}
+
+.quote-mark {
+  font-family: 'Playfair Display', serif;
+  color: #c77b83;
+  font-size: 65px;
+  line-height: .8;
+}
+
+.quote-section h2 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 500;
+  font-size: clamp(26px, 5vw, 43px);
+  line-height: 1.5;
+  color: var(--wine);
+}
+
+.quote-section p {
+  margin-top: 20px;
+  font-family: 'Caveat', cursive;
+  color: var(--red);
+  font-size: 23px;
+}
+
+/* =========================
+   GALERI FOTO — SCRAPBOOK MAROON
+========================= */
+
+.gallery-section {
+  background:
+    radial-gradient(circle at 10% 15%, #f5e5e1, transparent 25%),
+    radial-gradient(circle at 90% 85%, #f2e0dc, transparent 25%),
+    #fffaf5;
+  overflow: hidden;
+}
+
+.gallery-heading {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.gallery-heading::before {
+  content: "♡";
+  display: block;
+  font-family: 'Caveat', cursive;
+  font-size: 36px;
+  color: #bd6575;
+  margin-bottom: 8px;
+}
+
+.gallery-heading h2 {
+  font-family: 'Playfair Display', serif;
+  color: var(--wine);
+  font-size: clamp(40px, 7vw, 65px);
+  font-weight: 500;
+  margin: 12px 0;
+  letter-spacing: -1px;
+}
+
+.gallery-heading p {
+  color: #927777;
+  font-size: 13px;
+  line-height: 2;
+}
+
+.gallery-heading .eyebrow {
+  color: var(--cherry);
+}
+
+.gallery-decoration {
+  text-align: center;
+  color: #bd6575;
+  font-family: 'Caveat', cursive;
+  font-size: 22px;
+  margin-top: 15px;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 38px 30px;
+  max-width: 930px;
+  margin: auto;
+  padding: 15px 10px;
+}
+
+.photo-card {
+  position: relative;
+  background: #fffaf3;
+  padding: 11px 11px 42px;
+  border: 1px solid #dfc3b8;
+  border-radius: 4px;
+  box-shadow:
+    0 4px 8px rgba(104, 29, 44, .07),
+    0 12px 25px rgba(104, 29, 44, .10);
+  cursor: pointer;
+  transition: transform .35s ease, box-shadow .35s ease;
+}
+
+/* Bingkai dalam */
+.photo-card::after {
+  content: "";
+  position: absolute;
+  inset: 5px;
+  border: 1px solid #f0dfd5;
+  pointer-events: none;
+}
+
+/* Aksen hati kecil */
+.photo-card::before {
+  content: "♡";
+  position: absolute;
+  top: -14px;
+  right: -10px;
+  width: 30px;
+  height: 30px;
+  display: grid;
+  place-items: center;
+  color: #8f263d;
+  background: #f8e6df;
+  border: 1px solid #d8b3a9;
+  border-radius: 50%;
+  font-size: 16px;
+  z-index: 3;
+}
+
+/* Foto sedikit miring bergantian */
+.photo-card:nth-child(odd) {
+  transform: rotate(-2deg);
+}
+
+.photo-card:nth-child(even) {
+  transform: rotate(2deg);
+}
+
+.photo-card:nth-child(3n) {
+  transform: rotate(-1deg);
+}
+
+.photo-card:hover {
+  transform: rotate(0deg) translateY(-7px) scale(1.025);
+  box-shadow: 0 18px 35px rgba(104, 29, 44, .18);
+  z-index: 5;
+}
+
+.photo-card img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  display: block;
+  object-fit: cover;
+  background: #f1e4df;
+  border: 1px solid #ead8cc;
+  border-radius: 2px;
+}
+
+.photo-card .caption {
+  position: absolute;
+  bottom: 10px;
+  left: 5px;
+  right: 5px;
+  text-align: center;
+  color: #86545b;
+  font-family: 'Caveat', cursive;
+  font-size: 20px;
+}
+
+.gallery-note {
+  max-width: 500px;
+  margin: 60px auto 0;
+  padding: 22px;
+  text-align: center;
+  font-family: 'Caveat', cursive;
+  font-size: 25px;
+  color: var(--wine);
+  border-top: 1px dashed #d8aeb0;
+  border-bottom: 1px dashed #d8aeb0;
+}
+
+.gallery-note span {
+  display: block;
+  font-size: 17px;
+  color: #b77c7e;
+  margin-top: 5px;
+}
+
+/* TAMPILAN PONSEL */
+@media (max-width: 700px) {
+  .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 29px 17px;
+    padding: 12px 8px;
+  }
+
+  .photo-card {
+    padding: 8px 8px 35px;
+  }
+
+  .photo-card:nth-child(odd) {
+    transform: rotate(-1.8deg);
+  }
+
+  .photo-card:nth-child(even) {
+    transform: rotate(1.8deg);
+  }
+
+  .photo-card:hover {
+    transform: rotate(0deg) translateY(-4px);
+  }
+
+  .photo-card .caption {
+    font-size: 17px;
+  }
+
+  .gallery-note {
+    margin-top: 45px;
+    font-size: 22px;
+  }
+
+  .gallery-note span {
+    font-size: 16px;
+  }
+}
+
+/* =========================
+   DOA UNTUK MAK & BAK
+========================= */
+
+.prayer-section {
+  background:
+    radial-gradient(circle at 10% 15%, #f4e4df, transparent 28%),
+    radial-gradient(circle at 90% 85%, #f3e1dc, transparent 28%),
+    var(--cream);
+  padding: 100px 22px;
+}
+
+.prayer-card {
+  max-width: 760px;
+  margin: auto;
+  padding: 65px clamp(25px, 7vw, 75px);
+  text-align: center;
+  position: relative;
+  background: var(--paper);
+  border: 1px solid #e8d1c9;
+  box-shadow: 0 15px 50px rgba(80, 40, 40, .07);
+}
+
+.prayer-card::before {
+  content: "";
+  position: absolute;
+  inset: 10px;
+  border: 1px solid #f0dfd8;
+  pointer-events: none;
+}
+
+.prayer-card .eyebrow {
+  color: var(--cherry);
+}
+
+.prayer-card h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(32px, 6vw, 49px);
+  font-weight: 500;
+  line-height: 1.25;
+  color: var(--wine);
+  margin: 20px 0 28px;
+}
+
+.prayer-arabic {
+  font-family: 'Times New Roman', serif;
+  font-size: clamp(27px, 5vw, 38px);
+  line-height: 2;
+  color: var(--wine);
+  direction: rtl;
+  margin: 25px 0;
+}
+
+.prayer-divider {
+  width: 75px;
+  height: 1px;
+  background: #d9b5b0;
+  margin: 28px auto;
+}
+
+.prayer-text {
+  max-width: 550px;
+  margin: auto;
+  color: #584443;
+  font-size: 14px;
+  line-height: 2.2;
+}
+
+.prayer-amen {
+  margin-top: 28px;
+  font-family: 'Caveat', cursive;
+  color: var(--cherry);
+  font-size: 27px;
+}
+
+.prayer-decoration {
+  margin-top: 25px;
+  color: #bd6575;
+  font-size: 23px;
+}
+
+/* =========================
+   FOTO BESAR
+========================= */
+
+.lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(35, 15, 20, .94);
+  align-items: center;
+  justify-content: center;
+  padding: 25px;
+}
+
+.lightbox.show { display: flex; }
+
+.lightbox img {
+  max-width: min(90vw, 650px);
+  max-height: 82vh;
+  object-fit: contain;
+  border: 10px solid white;
+  box-shadow: 0 10px 50px #0005;
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 20px;
+  right: 25px;
+  color: white;
+  background: none;
+  border: none;
+  font-size: 38px;
+  cursor: pointer;
+}
+
+/* =========================
+   PENUTUP
+========================= */
+
+.ending {
+  background: var(--wine);
+  color: #fff8f1;
+  text-align: center;
+  padding: 105px 22px;
+  position: relative;
+  overflow: hidden;
+}
+
+.ending-inner {
+  max-width: 730px;
+  margin: auto;
+  position: relative;
+  z-index: 1;
+}
+
+.ending .eyebrow { color: #e8b9bd; }
+
+.ending h2 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 500;
+  font-size: clamp(43px, 8vw, 76px);
+  line-height: 1.12;
+  margin: 23px 0;
+}
+
+.ending h2 em { color: #e8b9bd; }
+
+.ending p {
+  color: #e9d4d0;
+  font-size: 13px;
+  line-height: 2.1;
+  max-width: 510px;
+  margin: auto;
+}
+
+.ending-sign {
+  margin-top: 34px;
+  font-family: 'Caveat', cursive;
+  font-size: 29px;
+  color: #f0c6c5;
+}
+
+.ending-decoration {
+  font-size: 25px;
+  color: #d88b95;
+  margin-top: 25px;
+}
+
+footer {
+  padding: 22px;
+  text-align: center;
+  background: #4e1723;
+  color: #d9b7b4;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+/* =========================
+   TAMPILAN PONSEL
+========================= */
+
+@media (max-width: 700px) {
+  .cover-card {
+    min-height: 610px;
+    padding: 65px 20px;
+  }
+
+  .cover h1 {
+    font-size: clamp(47px, 14vw, 68px);
+  }
+
+  .corner.one { left: 20px; }
+  .corner.two { right: 20px; }
+
+  .section { padding: 75px 18px; }
+
+  .letter-paper { padding: 48px 22px; }
+
+  .letter-paper p {
+    font-size: 13px;
+    line-height: 2.5;
+  }
+
+  .gallery-section {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+
+  .prayer-section {
+    padding: 75px 18px;
+  }
+
+  .prayer-card {
+    padding: 55px 25px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- SAMPUL -->
+<section class="cover" id="home">
+  <div class="cover-card">
+
+    <div class="cover-top">Kenangan keluarga · Edisi istimewa</div>
+
+    <span class="corner one">✿</span>
+    <span class="corner two">♡</span>
+    <span class="corner three">♡</span>
+    <span class="corner four">✿</span>
+
+    <div class="cover-stamp">
+      <span>🍒</span>
+    </div>
+
+    <div class="cover-kicker">sebuah buku kecil penuh cinta</div>
+
+    <h1>Family<br><em>Japung.</em></h1>
+
+    <p class="cover-subtitle">
+      Rumah yang Selalu<br>
+      Punya Cerita
+    </p>
+
+    <div class="cover-divider"></div>
+
+    <p class="cover-dedication">
+      Sebuah surat istimewa<br>
+      untuk Mak dan Bak tersayang
+    </p>
+
+    <button class="open-button" onclick="document.getElementById('intro').scrollIntoView({behavior:'smooth'})">
+      BUKA CERITA KITA &nbsp; ♡
+    </button>
+
+    <div class="cover-bottom">dibuat dengan sepenuh cinta ♡</div>
+
+  </div>
+</section>
+
+<!-- PEMBUKA -->
+<section class="intro" id="intro">
+  <div class="intro-inner">
+
+    <div class="eyebrow">SEBUAH CERITA DARI HATI KAMI</div>
+
+    <h2>Untuk dua orang<br>yang selalu punya<br><em>tempat di hati.</em></h2>
+
+    <p>
+      Ada rumah yang tidak hanya menyimpan kenangan,
+      tetapi juga menyimpan begitu banyak cerita tentang
+      orang-orang yang kita sayangi. Dan bagi kami,
+      rumah Mak dan Bak adalah salah satunya.
+    </p>
+
+    <div class="intro-flower">✿ &nbsp; ♡ &nbsp; ✿</div>
+
+  </div>
+</section>
+
+<!-- SURAT -->
+<section class="section letter-section" id="letter">
+
+  <div class="container">
+
+    <div class="letter-heading">
+      <div class="eyebrow">SURAT KECIL UNTUK KALIAN</div>
+      <h2>Mak & Bak,</h2>
+      <p>ada banyak hal yang ingin kami sampaikan ♡</p>
+    </div>
+
+    <div class="letter-envelope" id="letter-envelope">
+
+      <div class="envelope-icon">💌</div>
+
+      <p>
+        Ada surat kecil yang kami tulis<br>
+        khusus untuk Mak dan Bak.
+      </p>
+
+      <div class="small-note">
+        Buka pelan-pelan, ya. Ada banyak cinta di dalamnya.
+      </div>
+
+      <button class="letter-button" onclick="openLetter()">
+        BACA SURAT UNTUK MAK & BAK ♡
+      </button>
+
+    </div>
+
+    <!-- ISI SURAT -->
+    <div class="letter-paper" id="letter-paper">
+
+      <div class="letter-date">Dengan segenap cinta, untuk Mak dan Bak...</div>
+
+      <p>
+        Kalau mengingat rumah Mak dan Bak, rasanya selalu ada banyak
+        cerita yang ikut muncul di kepala. Rumah yang tadinya biasa
+        saja bisa mendadak ramai karena kedatangan anak-anak dan cucu-cucu.
+        Ada suara orang bercanda, obrolan yang bersahutan, makanan
+        yang dinikmati bersama, sampai hal-hal kecil yang akhirnya
+        jadi kenangan paling menyenangkan.
+      </p>
+
+      <p>
+        Sekarang, keadaan memang sudah sedikit berbeda. Anak-anak Mak
+        sudah punya kehidupan masing-masing. Ada yang ikut suami,
+        ada yang kerja jauh sampai ke luar negeri, dan ada juga yang
+        tinggal di Jawa. Kami tumbuh, punya kesibukan, dan harus
+        menjalani kehidupan di tempat yang berbeda-beda.
+      </p>
+
+      <p>
+        Kami tahu, mungkin ada hari-hari ketika Mak merasa rumah
+        jadi lebih sepi. Tidak ada lagi semua anak yang bisa ditemui
+        kapan saja. Tidak ada cucu-cucu yang setiap saat bisa diajak
+        bercanda. Kami juga tahu Mak sering melow karena kangen
+        anak-anak dan cucu-cucu. Kalau boleh jujur, kami pun sering
+        merasakan hal yang sama.
+      </p>
+
+      <p>
+        Bak, meskipun kadang masih suka galak dan tegas, kami tahu
+        Bak selalu punya cara sendiri untuk menunjukkan perhatian.
+        Di balik omelan dan wajah serius itu, ada kasih sayang yang
+        mungkin tidak selalu diucapkan, tetapi selalu bisa kami rasakan.
+        Jangan berubah jadi terlalu lembut juga, Bak, nanti anak-anak
+        malah bingung kalau nggak ada yang galak di rumah. Hehehe.
+      </p>
+
+      <p>
+        Maaf kalau sekarang kami belum bisa sesering dulu datang
+        berkunjung. Maaf kalau kadang hanya bisa menyapa lewat telepon,
+        mengirim kabar lewat pesan, atau sekadar bertanya apakah Mak
+        dan Bak sudah makan. Bukan karena kami lupa, apalagi tidak
+        rindu. Justru ada banyak waktu ketika kami ingin sekali
+        bisa duduk bersama lagi di rumah itu.
+      </p>
+
+      <p>
+        Kami kangen suasana rumah yang ramai. Kangen makan bersama,
+        bercanda sampai lupa waktu, mendengar cerita yang itu-itu lagi,
+        dan melihat Mak serta Bak ada di tengah-tengah kami.
+        Hal-hal sederhana yang mungkin dulu terasa biasa, sekarang
+        justru menjadi sesuatu yang sangat kami rindukan.
+      </p>
+
+      <p>
+        Mak, Bak, semoga selalu diberi kesehatan, umur yang panjang,
+        hati yang tenang, dan rezeki yang penuh berkah. Semoga Allah
+        selalu menjaga Mak dan Bak di mana pun berada. Kami ingin
+        masih punya banyak kesempatan untuk pulang, berkumpul,
+        dan menciptakan cerita-cerita baru bersama.
+      </p>
+
+      <p>
+        Kami memang sudah besar dan sekarang punya jalan masing-masing.
+        Tapi sejauh apa pun kami pergi, rumah Mak dan Bak akan selalu
+        punya tempat tersendiri di hati kami. Kami akan selalu menjadi
+        anak-anak yang sama ketika berada di rumah itu.
+      </p>
+
+      <p>
+        Jadi, jangan pernah merasa sendiri, ya, Mak, Bak.
+        Mungkin rumah sedang tidak seramai dulu, tetapi kasih sayang
+        kami tidak pernah ikut pergi. Kami selalu ingat, selalu rindu,
+        dan selalu punya alasan untuk kembali.
+      </p>
+
+      <p class="closing">
+        Mak, Bak, kalau nanti rumah kembali ramai, jangan bosan
+        mendengar suara kami, ya. Simpan selalu cerita-cerita baru
+        untuk kita bagi bersama. Karena rumah ini akan selalu menjadi
+        salah satu tempat paling hangat untuk pulang.
+        <br><br>
+        Kami sayang Mak dan Bak. Banyak-banyak. ♡
+      </p>
+
+      <div class="letter-sign">Dengan cinta, selalu ♡</div>
+
+    </div>
+  </div>
+</section>
+
+<!-- KUTIPAN -->
+<section class="quote-section">
+  <div class="quote-inner">
+
+    <div class="quote-mark">“</div>
+
+    <h2>
+      Sejauh apa pun kaki melangkah,
+      selalu ada rumah yang diam-diam
+      kita rindukan.
+    </h2>
+
+    <p>Dan rumah itu akan selalu menjadi tempat kita pulang ♡</p>
+
+  </div>
+</section>
+
+<!-- GALERI FOTO -->
+<section class="section gallery-section" id="gallery">
+
+  <div class="container">
+
+    <div class="gallery-heading">
+      <div class="eyebrow">SEJUTA CERITA DALAM SATU KELUARGA</div>
+
+      <h2>Album Kenangan</h2>
+
+      <p>
+        Karena setiap foto punya cerita,<br>
+        dan setiap cerita selalu punya tempat di hati.
+      </p>
+
+      <div class="gallery-decoration">
+        ✿ potongan kecil dari kebersamaan kita ✿
+      </div>
+    </div>
+
+    <div class="gallery-grid">
+
+      <div class="photo-card" onclick="openPhoto(this)">
+        <img src="images/foto-1.jpg" alt="Kenangan keluarga 1">
+        <div class="caption">kenangan manis ♡</div>
+      </div>
+
+      <div class="photo-card" onclick="openPhoto(this)">
+        <img src="images/foto-2.jpg" alt="Kenangan keluarga 2">
+        <div class="caption">cerita kesayangan</div>
+      </div>
+
+      <div class="photo-card" onclick="openPhoto(this)">
+        <img src="images/foto-3.jpg" alt="Kenangan keluarga 3">
+        <div class="caption">bersama adalah rumah</div>
+      </div>
+
+      <div class="photo-card" onclick="openPhoto(this)">
+        <img src="images/foto-4.jpg" alt="Kenangan keluarga 4">
+        <div class="caption">bahagia sederhana ♡</div>
+      </div>
+
+      <div class="photo-card" onclick="openPhoto(this)">
+        <img src="images/foto-5.jpg" alt="Kenangan keluarga 5">
+        <div class="caption">orang-orang tersayang</div>
+      </div>
+
+      <div class="photo-card" onclick="openPhoto(this)">
+        <img src="images/foto-6.jpg" alt="Kenangan keluarga 6">
+        <div class="caption">hari yang berkesan</div>
+      </div>
+
+      <div class="photo-card" onclick="openPhoto(this)">
+        <img src="images/foto-7.jpg" alt="Kenangan keluarga 7">
+        <div class="caption">momen berharga</div>
+      </div>
+
+      <div class="photo-card" onclick="openPhoto(this)">
+        <img src="images/foto-8.jpg" alt="Kenangan keluarga 8">
+        <div class="caption">selalu di hati</div>
+      </div>
+
+      <div class="photo-card" onclick="openPhoto(this)">
+        <img src="images/foto-9.jpg" alt="Kenangan keluarga 9">
+        <div class="caption">rumah ternyaman</div>
+      </div>
+
+      <div class="photo-card" onclick="openPhoto(this)">
+        <img src="images/foto-10.jpg" alt="Kenangan keluarga 10">
+        <div class="caption">keluarga selamanya ♡</div>
+      </div>
+
+    </div>
+
+    <div class="gallery-note">
+      Setiap kenangan punya ceritanya sendiri.
+      <span>Dan semuanya selalu berharga untuk kita. ♡</span>
+    </div>
+
+  </div>
+</section>
+
+<!-- DOA UNTUK MAK & BAK -->
+<section class="prayer-section" id="doa">
+  <div class="prayer-card">
+
+    <div class="eyebrow">DOA TERBAIK UNTUK MAK & BAK</div>
+
+    <h2>Semoga Selalu<br> dalam Lindungan-Nya</h2>
+
+    <div class="prayer-arabic">
+      اللَّهُمَّ بَارِكْ لَهُمَا وَاحْفَظْهُمَا
+    </div>
+
+    <div class="prayer-divider"></div>
+
+    <p class="prayer-text">
+      Ya Allah, panjangkanlah umur Mak dan Bak dalam kebaikan,
+      sehatkanlah tubuh mereka, lapangkanlah hati mereka,
+      berkahilah setiap rezeki dan langkah mereka.
+      Berikan kami kesempatan untuk terus berbakti,
+      membahagiakan, dan menghabiskan lebih banyak waktu
+      bersama mereka.
+    </p>
+
+    <div class="prayer-amen">
+      Aamiin ya Rabbal 'alamin.
+    </div>
+
+    <div class="prayer-decoration">✿ &nbsp; ♡ &nbsp; ✿</div>
+
+  </div>
+</section>
+
+<!-- FOTO BESAR -->
+<div class="lightbox" id="lightbox" onclick="closePhoto()">
+  <button class="lightbox-close" aria-label="Tutup" onclick="closePhoto()">×</button>
+  <img id="lightbox-image" src="" alt="Foto kenangan keluarga">
+</div>
+
+<!-- PENUTUP -->
+<section class="ending">
+
+  <div class="ending-inner">
+
+    <div class="eyebrow">SAMPAI KITA BERKUMPUL KEMBALI</div>
+
+    <h2>
+      Sejauh apa pun<br>
+      kita pergi,<br>
+      <em>rumah tetaplah rumah.</em>
+    </h2>
+
+    <p>
+      Untuk Mak dan Bak, terima kasih sudah menjadi bagian
+      dari begitu banyak cerita indah dalam keluarga ini.
+      Semoga selalu sehat, bahagia, dan dikelilingi kasih sayang.
+      Tunggu kami pulang, ya. Masih banyak cerita yang ingin
+      kami bagi bersama.
+    </p>
+
+    <div class="ending-sign">
+      Kami sayang Mak & Bak. ♡
+    </div>
+
+    <div class="ending-decoration">🍒 &nbsp; ♡ &nbsp; 🎀</div>
+
+  </div>
+
+</section>
+
+<footer>
+  DIBUAT DENGAN CINTA · UNTUK MAK & BAK · RUMAH KITA SELAMANYA ♡
+</footer>
+
+<script>
+/* MEMBUKA SURAT */
+function openLetter() {
+  const letter = document.getElementById('letter-paper');
+  const envelope = document.getElementById('letter-envelope');
+
+  letter.classList.add('show');
+  envelope.style.display = 'none';
+
+  setTimeout(function() {
+    letter.scrollIntoView({
+      behavior: 'smooth',
+      block: 'start'
+    });
+  }, 150);
+}
+
+/* MEMBUKA FOTO */
+function openPhoto(card) {
+  const image = card.querySelector('img');
+  const lightbox = document.getElementById('lightbox');
+  const lightboxImage = document.getElementById('lightbox-image');
+
+  lightboxImage.src = image.src;
+  lightbox.classList.add('show');
+  document.body.style.overflow = 'hidden';
+}
+
+/* MENUTUP FOTO */
+function closePhoto() {
+  document.getElementById('lightbox').classList.remove('show');
+  document.body.style.overflow = '';
+}
+
+/* TOMBOL ESC UNTUK MENUTUP FOTO */
+document.addEventListener('keydown', function(event) {
+  if (event.key === 'Escape') {
+    closePhoto();
+  }
+});
+</script>
+
+</body>
+</html>
